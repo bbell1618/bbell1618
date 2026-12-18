@@ -1,53 +1,52 @@
 # Brandon Bell
 
-**Systems & Instrumentation Engineer**  
-Scientific instruments · Lab automation · DFM/DFT · V&V · Build/test flows · Internal tools
+**Systems, NPI & Manufacturing Engineer**  
+Scientific instruments · Medical devices · Lab automation · DFM/DFT · V&V · IQ/OQ/PQ · Build and test flows
+
+Portfolio: **[bbelllabs.com](https://bbelllabs.com)**
 
 ---
 
 ## About
 
-I like taking complex, partly messy systems and making them work reliably in the real world.
+I take complex, partly messy systems and make them work reliably in the real world: instruments, the processes that build them, and the tools around them.
 
-My background spans:
+- **RheoSense.** Owned build, calibration and QC for the Initium microfluidic viscometer line. Took a long-stalled chip-cleaning accessory from prototype to production in under six months: rebuilt the BOM (parts cost $2,800 to $900), built fixtures and SOPs, wrote and ran the IQ/OQ/PQ, and shipped the first 20 units.
+- **ZEISS Microscopy.** New product introduction for X-ray microscopy instruments: service documentation, training material, and Python tools that replaced email-and-spreadsheet handoffs.
+- **Independent product development.** Designed and built small electromechanical devices end to end with CAD, FDM 3D printing, PCBs and Arduino-class microcontrollers.
+- **Golden Era.** Internal web apps, AI-backed automation and data systems that replaced manual work at a commercial insurance agency.
 
-- Scientific instruments at **RheoSense**, where I owned build/calibration/QC flows for the Initium viscometer line and led the productization of a stalled chip-cleaning accessory.  
-- NPI and documentation tooling at **ZEISS Microscopy**, creating service docs and Python-based automation for microscopy instruments.  
-- Independent hardware work, designing and shipping small devices and fixtures using **CAD, FDM 3D printing, and Arduino-class microcontrollers**.  
-- Systems & automation work at **Golden Era**, where I designed a Market Matrix and AI-backed tools that turn a legacy, inbox-driven operation into a structured system.
-
-I’m currently looking for mid-level **Systems / R&D / Product Development Engineer** roles working on scientific instruments, lab automation platforms, or related hardware-centric systems.
+I'm looking for a **systems, manufacturing, R&D or product development engineering** role on scientific instruments, medical devices or lab automation, owning a subsystem from "it mostly works" to robust, manufacturable and trusted.
 
 ---
 
-## Selected Projects
+## Selected projects
 
-- **Chip Cleaning Station – Prototype → Product (sample code & analysis)**  
-  Small, sanitized example of how I would model the data, tests, and build/test flows for turning an accessory from prototype into a shippable product.
+- **[Meridian IP-1](https://github.com/bbell1618/meridian-ip1)** · [see it live](https://bbelllabs.com/work/meridian-ip1)  
+  A made-up surgical irrigation pump, its routed four-layer controller board, and a two-minute video in English and Mandarin that shows a board assembler one solder defect and exactly how to fix it.
 
-- **Initium Build/Test Flow – Simulation & Analysis**  
-  Code and notebooks that simulate/visualize build/test sequences and acceptance criteria for an instrument-like system.
+- **[Instrument Build & Test Pipeline Simulator](https://github.com/bbell1618/instrument-build-test-sim)**  
+  Simulates units flowing through an instrument build and test line, with stage yields and cycle times.
 
-- **Embedded Device & Fixture – 3D-Printed + Arduino**  
-  Firmware, CAD, and documentation for a small embedded device and its 3D-printed enclosure/fixture (representative of my independent product-development work).
+- **[Viscometry Analysis Toolkit](https://github.com/bbell1618/viscometry-analysis-toolkit)**  
+  Explores shear-rate-dependent viscosity with synthetic data.
 
-- **Market Matrix & ACORD Auto-Filler (Synthetic Data)**  
-  Example implementation of a Market Matrix and ACORD form auto-filler using synthetic data, showing how I use Python + simple automation to encode complex business rules.
+- **[Market Matrix Demo](https://github.com/bbell1618/market-matrix-demo)**  
+  Encodes complex placement rules for synthetic trucking risks and builds a simplified submission.
 
 ---
 
-## Tech Stack
+## Toolbox
 
-- **Languages:** Python, C/C++ (Arduino), MATLAB, SQL  
-- **Instrumentation & Test:** LabVIEW, DAQ, oscilloscopes/DMMs, electronic test equipment  
-- **Hardware & Proto:** CAD, FDM 3D printing, Arduino/microcontrollers, simple PCB rework  
-- **Data & Tools:** Jupyter, Pandas/NumPy, basic SQLite/SQL, Git  
-- **Automation & AI:** Python scripting for internal tools, OpenAI API / LLMs, workflow tools (e.g., n8n, Make)
+- **Engineering:** systems engineering, NPI, DFM/DFT, V&V, process validation (IQ/OQ/PQ), test development, calibration, root cause analysis
+- **Hardware and test:** CAD, FDM 3D printing, PCB design, Arduino and microcontrollers, LabVIEW, DAQ, oscilloscopes and DMMs
+- **Software:** Python, C/C++ (Arduino), MATLAB, SQL, TypeScript and React
+- **Automation and AI:** AI-assisted development, LLM APIs, workflow automation (n8n)
 
 ---
 
 ## Links
 
-- [LinkedIn](https://www.linkedin.com/in/brandonbell1618/)  
+- [bbelllabs.com](https://bbelllabs.com)
+- [LinkedIn](https://www.linkedin.com/in/brandonbell1618/)
 - [Email](mailto:bbell1618@gmail.com)
-
