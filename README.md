@@ -25,14 +25,20 @@ I'm looking for a **systems, manufacturing, R&D or product development engineeri
 - **[Meridian IP-1](https://github.com/bbell1618/meridian-ip1)** · [see it live](https://bbelllabs.com/work/meridian-ip1)  
   A made-up surgical irrigation pump, its routed four-layer controller board, and a two-minute video in English and Mandarin that shows a board assembler one solder defect and exactly how to fix it.
 
-- **[Instrument Build & Test Pipeline Simulator](https://github.com/bbell1618/instrument-build-test-sim)**  
-  Simulates units flowing through an instrument build and test line, with stage yields and cycle times.
+- **[Visual Work Instruction](https://github.com/bbell1618/visual-work-instruction)** · [see it live](https://bbelllabs.com/work/visual-work-instruction)  
+  A narrated training film and an interactive SOP for assembling an acoustic dispense head, with in-step checks, nonconformance capture and a signed build record.
 
-- **[Viscometry Analysis Toolkit](https://github.com/bbell1618/viscometry-analysis-toolkit)**  
-  Explores shear-rate-dependent viscosity with synthetic data.
+- **[LineLab: Instrument Build & Test Simulator](https://github.com/bbell1618/instrument-build-test-sim)** · [try it](https://bbell1618.github.io/instrument-build-test-sim/)  
+  Monte Carlo model of a five-stage build and test line: throughput, WIP, bottlenecks, rolled yield and side-by-side scenarios.
 
-- **[Market Matrix Demo](https://github.com/bbell1618/market-matrix-demo)**  
-  Encodes complex placement rules for synthetic trucking risks and builds a simplified submission.
+- **[FlowLab: Viscometry Explorer](https://github.com/bbell1618/viscometry-analysis-toolkit)** · [try it](https://bbell1618.github.io/viscometry-analysis-toolkit/)  
+  Generates and fits flow curves (Newtonian, power law, Carreau, Cross) with residuals, temperature and concentration sweeps.
+
+- **[Maker Projects](https://github.com/bbell1618/maker-projects)**  
+  Five hardware builds in parametric CAD with ESP32 firmware: a smart candle, a smart-home sensor box, MX keycaps, cookie cutters and a book-shaped dice tower.
+
+- **[Market Matrix](https://github.com/bbell1618/market-matrix-demo)** · [try it](https://bbell1618.github.io/market-matrix-demo/)  
+  An explainable rules engine that screens synthetic trucking risks against market rules and builds a simplified submission.
 
 ---
 
