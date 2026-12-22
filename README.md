@@ -1,43 +1,40 @@
 # Brandon Bell
 
-**Systems, NPI & Manufacturing Engineer**  
-Scientific instruments · Medical devices · Lab automation · DFM/DFT · V&V · IQ/OQ/PQ · Build and test flows
+**Manufacturing and NPI engineer for scientific instruments and medical devices**
 
-Portfolio: **[bbelllabs.com](https://bbelllabs.com)**
+Portfolio: **[bbelllabs.com](https://bbelllabs.com)**, with a [one-page resume](https://bbelllabs.com/Brandon_Bell_Resume.pdf)
 
 ---
 
 ## About
 
-I take complex, partly messy systems and make them work reliably in the real world: instruments, the processes that build them, and the tools around them.
+I take instruments from prototype to production: the build, the fixtures, the tests and the training.
 
-- **RheoSense.** Owned build, calibration and QC for the Initium microfluidic viscometer line. Took a long-stalled chip-cleaning accessory from prototype to production in under six months: rebuilt the BOM (parts cost $2,800 to $900), built fixtures and SOPs, wrote and ran the IQ/OQ/PQ, and shipped the first 20 units.
-- **ZEISS Microscopy.** New product introduction for X-ray microscopy instruments: service documentation, training material, and Python tools that replaced email-and-spreadsheet handoffs.
-- **Independent product development.** Designed and built small electromechanical devices end to end with CAD, FDM 3D printing, PCBs and Arduino-class microcontrollers.
+- **RheoSense.** Owned the production launch of the [Initium 1+](https://bbelllabs.com/work/initium-production-launch) microfluidic viscometer. Took the [Chip Cleaning Station](https://bbelllabs.com/work/chip-cleaning-station) from prototype to product: parts cost per unit down 68%, profit per unit up 86%, full IQ/OQ/PQ written and run, and 20 pre-order units shipped in under six months.
+- **[ZEISS Microscopy](https://bbelllabs.com/work/zeiss-npi).** New product introduction for X-ray microscopes: service manuals, troubleshooting guides, training, and Python tools for document intake and review.
+- **[Independent product design](https://bbelllabs.com/work/independent-product-design).** Small electromechanical products of my own, with CAD, 3D printing, PCBs and Arduino-class microcontrollers.
 - **Golden Era.** Internal web apps, AI-backed automation and data systems that replaced manual work at a commercial insurance agency.
-
-I'm looking for a **systems, manufacturing, R&D or product development engineering** role on scientific instruments, medical devices or lab automation, owning a subsystem from "it mostly works" to robust, manufacturable and trusted.
 
 ---
 
 ## Selected projects
 
-- **[Meridian IP-1](https://github.com/bbell1618/meridian-ip1)** · [see it live](https://bbelllabs.com/work/meridian-ip1)  
+- **[Meridian IP-1](https://github.com/bbell1618/meridian-ip1)**, [see it live](https://bbelllabs.com/work/meridian-ip1)  
   A made-up surgical irrigation pump, its routed four-layer controller board, and a two-minute video in English and Mandarin that shows a board assembler one solder defect and exactly how to fix it.
 
-- **[Visual Work Instruction](https://github.com/bbell1618/visual-work-instruction)** · [see it live](https://bbelllabs.com/work/visual-work-instruction)  
+- **[Visual Work Instruction](https://github.com/bbell1618/visual-work-instruction)**, [see it live](https://bbelllabs.com/work/visual-work-instruction)  
   A narrated training film and an interactive SOP for assembling an acoustic dispense head, with in-step checks, nonconformance capture and a signed build record.
 
-- **[LineLab: Instrument Build & Test Simulator](https://github.com/bbell1618/instrument-build-test-sim)** · [try it](https://bbell1618.github.io/instrument-build-test-sim/)  
+- **[LineLab: Instrument Build & Test Simulator](https://github.com/bbell1618/instrument-build-test-sim)**, [try it](https://bbell1618.github.io/instrument-build-test-sim/)  
   Monte Carlo model of a five-stage build and test line: throughput, WIP, bottlenecks, rolled yield and side-by-side scenarios.
 
-- **[FlowLab: Viscometry Explorer](https://github.com/bbell1618/viscometry-analysis-toolkit)** · [try it](https://bbell1618.github.io/viscometry-analysis-toolkit/)  
+- **[FlowLab: Viscometry Explorer](https://github.com/bbell1618/viscometry-analysis-toolkit)**, [try it](https://bbell1618.github.io/viscometry-analysis-toolkit/)  
   Generates and fits flow curves (Newtonian, power law, Carreau, Cross) with residuals, temperature and concentration sweeps.
 
 - **[Maker Projects](https://github.com/bbell1618/maker-projects)**  
-  Five hardware builds in parametric CAD with ESP32 firmware: a smart candle, a smart-home sensor box, MX keycaps, cookie cutters and a book-shaped dice tower.
+  Parametric CAD and ESP32 firmware for five of my product ideas, rebuilt with AI assistance. My original Fusion 360 models are on [bbelllabs.com](https://bbelllabs.com/work/independent-product-design).
 
-- **[Market Matrix](https://github.com/bbell1618/market-matrix-demo)** · [try it](https://bbell1618.github.io/market-matrix-demo/)  
+- **[Market Matrix](https://github.com/bbell1618/market-matrix-demo)**, [try it](https://bbell1618.github.io/market-matrix-demo/)  
   An explainable rules engine that screens synthetic trucking risks against market rules and builds a simplified submission.
 
 ---
