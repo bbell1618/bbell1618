@@ -1,6 +1,6 @@
 # Brandon Bell
 
-**Manufacturing and NPI engineer for scientific instruments and medical devices**
+**Systems, NPI and manufacturing engineer for scientific instruments and medical devices**
 
 Portfolio: **[bbelllabs.com](https://bbelllabs.com)**, with a [one-page resume](https://bbelllabs.com/Brandon_Bell_Resume.pdf)
 
